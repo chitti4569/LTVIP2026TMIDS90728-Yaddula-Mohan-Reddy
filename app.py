@@ -121,13 +121,5 @@ print(score)
 
 y_test_arr = np.array(y_test)
 p1_arr = np.array(p1)
-from sklearn.tree import DecisionTreeRegressor
-import joblib
 
-model = DecisionTreeRegressor()
-
-model.fit(X_train, y_train)   # IMPORTANT
-
-joblib.dump(model, "model.save")
-joblib.dump(scaler, "transform.save")
-
+joblib.dump(dr, "model.save")
